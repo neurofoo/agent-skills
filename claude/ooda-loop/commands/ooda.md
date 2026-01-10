@@ -1,6 +1,6 @@
-# OODE Loop Analysis
+# OODA Loop Analysis
 
-Run a complete OODE loop (Observe, Orient, Decide, Execute) on the problem or decision provided.
+Run a complete OODA loop (Observe, Orient, Decide, Execute) on the problem or decision provided.
 
 ## Instructions
 

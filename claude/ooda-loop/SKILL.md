@@ -1,5 +1,5 @@
 ---
-name: oode-loop
+name: ooda-loop
 description: Universal decision-making framework using the OODE loop (Observe, Orient, Decide, Execute). Provides slash commands for structured problem-solving across any domain—business, creative, research, technical, or personal decisions.
 ---
 
@@ -11,7 +11,7 @@ Slash commands for systematic decision-making based on Boyd's OODA loop.
 
 | Command | Purpose |
 |---------|---------|
-| `/oode` | Run full OODE loop analysis on a problem |
+| `/ooda` | Run full OODE loop analysis on a problem |
 | `/observe` | Gather facts and current state |
 | `/orient` | Analyze root causes and context |
 | `/decide` | Generate and evaluate options |
@@ -20,9 +20,9 @@ Slash commands for systematic decision-making based on Boyd's OODA loop.
 ## Usage
 
 ```
-/oode Why did our conversion rate drop 20%?
-/oode Should I accept this job offer?
-/oode How should I approach writing my novel?
+/ooda Why did our conversion rate drop 20%?
+/ooda Should I accept this job offer?
+/ooda How should I approach writing my novel?
 ```
 
 Or run individual phases:
