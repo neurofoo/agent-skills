@@ -1,57 +1,83 @@
 ---
 name: eisenhower
-description: Prioritization matrix that categorizes tasks by urgency and importance. Helps distinguish what matters from what's just loud. Based on Eisenhower's "What is important is seldom urgent" principle.
+description: Eisenhower Matrix prioritization categorizing tasks by urgency and importance into Do, Schedule, Delegate, Eliminate quadrants. Use for task prioritization, time management, or when overwhelmed.
 user-invocable: true
 ---
 
-# Eisenhower Matrix
+# Eisenhower Matrix Prioritization
 
-A decision-making framework attributed to Dwight D. Eisenhower that prioritizes tasks based on two dimensions: urgency and importance.
+Categorize tasks by urgency and importance to clarify what to do, schedule, delegate, or eliminate.
 
-The key insight: Urgent tasks demand attention but often aren't important. Important tasks drive results but rarely feel urgent.
+## Instructions
 
-## Available Commands
+Take the list of tasks provided and sort them into the four quadrants. Be honest about what's truly important (moves you toward goals) versus just urgent (feels pressing but may not matter).
 
-| Command | Purpose |
-|---------|---------|
-| `/eisenhower` | Categorize tasks into the 4-quadrant matrix |
-| `/prioritize` | Alias for /eisenhower |
+### Output Format
 
-## Usage
+**Context**
+What role/area are we prioritizing for? What's the time horizon?
 
-```
-/eisenhower [list of tasks or responsibilities]
-/prioritize My work tasks for this week
-```
-
-## The Matrix
+**The Matrix**
 
 ```
                     URGENT              NOT URGENT
               ┌─────────────────┬─────────────────┐
    IMPORTANT  │    Q1: DO       │   Q2: SCHEDULE  │
-              │  Crisis, fires, │  Planning, growth│
-              │   deadlines     │   relationships │
+              │                 │                 │
               ├─────────────────┼─────────────────┤
 NOT IMPORTANT │   Q3: DELEGATE  │   Q4: ELIMINATE │
-              │  Interruptions, │  Time wasters,  │
-              │  some meetings  │   busy work     │
+              │                 │                 │
               └─────────────────┴─────────────────┘
 ```
 
-## The Quadrants
+### Q1: DO (Urgent + Important)
+*Handle these immediately—real deadlines, crises, problems*
 
-| Quadrant | Action | Examples |
-|----------|--------|----------|
-| Q1: Urgent + Important | **DO** immediately | Deadlines, crises, emergencies |
-| Q2: Not Urgent + Important | **SCHEDULE** time | Planning, learning, relationships |
-| Q3: Urgent + Not Important | **DELEGATE** if possible | Most calls, some emails, some meetings |
-| Q4: Not Urgent + Not Important | **ELIMINATE** | Social media, busy work, time fillers |
+| Task | Why Urgent? | Why Important? | Do By |
+|------|-------------|----------------|-------|
+| [task] | [urgency] | [importance] | [when] |
 
-## Key Insight
+### Q2: SCHEDULE (Not Urgent + Important)
+*Block time for these—they don't scream but they matter most*
 
-**Q2 is where growth happens.** If you're always in Q1, you're firefighting. The goal is to spend more time in Q2 to prevent future Q1s.
+| Task | Why Important? | Schedule For | Time Needed |
+|------|----------------|--------------|-------------|
+| [task] | [importance] | [when] | [duration] |
 
-## References
+### Q3: DELEGATE (Urgent + Not Important)
+*Someone else can do these—or reduce their urgency*
 
-See `references/examples.md` for detailed walkthroughs.
+| Task | Why Urgent? | Who Can Handle? | Delegation Plan |
+|------|-------------|-----------------|-----------------|
+| [task] | [urgency] | [who] | [how] |
+
+### Q4: ELIMINATE (Not Urgent + Not Important)
+*Stop doing these—or radically reduce time spent*
+
+| Task | Why Are You Doing This? | Elimination Strategy |
+|------|-------------------------|---------------------|
+| [task] | [reason] | [how to stop] |
+
+**Time Distribution Analysis**
+
+| Quadrant | % of Time | Ideal % |
+|----------|-----------|---------|
+| Q1: Do | X% | 20-25% |
+| Q2: Schedule | X% | 60-70% |
+| Q3: Delegate | X% | 10-15% |
+| Q4: Eliminate | X% | <5% |
+
+**First Actions**
+1. Do now: [Q1 task]
+2. Schedule this week: [Q2 task with specific time block]
+3. Delegate today: [Q3 task with handoff plan]
+
+## Guidelines
+
+- "Urgent" = external deadline or consequence for delay
+- "Important" = contributes to goals, values, long-term success
+- Other people's urgency isn't automatically yours
+- Q2 tasks become Q1 if neglected—that's how fires start
+- Be honest: Q4 tasks often feel productive but aren't
+
+$ARGUMENTS

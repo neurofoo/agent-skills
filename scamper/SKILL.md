@@ -1,54 +1,104 @@
 ---
 name: scamper
-description: Creative brainstorming technique using seven prompts—Substitute, Combine, Adapt, Modify, Put to other uses, Eliminate, Reverse. Forces systematic exploration of creative possibilities.
+description: SCAMPER creative brainstorming with seven prompts—Substitute, Combine, Adapt, Modify, Put to other uses, Eliminate, Reverse. Use for innovation, product ideas, or breaking creative blocks.
 user-invocable: true
 ---
 
-# SCAMPER
+# SCAMPER Creative Exploration
 
-A creative thinking technique developed by Bob Eberle that uses seven types of questions to generate new ideas. Each letter prompts a different type of transformation.
+Apply all seven SCAMPER prompts to systematically explore creative possibilities for a product, service, process, or problem.
 
-## Available Commands
+## Instructions
 
-| Command | Purpose |
-|---------|---------|
-| `/scamper` | Run all 7 SCAMPER prompts on a problem |
-| `/substitute` | What can be substituted? |
-| `/combine` | What can be combined? |
-| `/adapt` | What can be adapted from elsewhere? |
-| `/modify` | What can be modified, magnified, or minimized? |
-| `/purpose` | What other uses could this have? |
-| `/eliminate` | What can be removed? |
-| `/reverse` | What can be reversed or rearranged? |
+Work through each of the seven prompts, generating multiple ideas for each. Quantity matters—don't self-edit too early. Wild ideas often lead to practical innovations.
 
-## Usage
+### Output Format
 
-```
-/scamper How to improve our onboarding flow
-/scamper A new type of coffee shop
-/substitute What else could our meeting use instead of slides?
-```
+**Subject**: [What we're SCAMPERing]
+**Goal**: [What we're trying to achieve]
 
-## The Prompts
+---
 
-| Letter | Question | Thinking Trigger |
-|--------|----------|------------------|
-| **S** | Substitute | What can I use instead? |
-| **C** | Combine | What can I merge or blend? |
-| **A** | Adapt | What can I copy or borrow? |
-| **M** | Modify | What can I change in form or quality? |
-| **P** | Put to other uses | What else could this do? |
-| **E** | Eliminate | What can I remove or simplify? |
-| **R** | Reverse | What if I flip or reorder this? |
+## S: SUBSTITUTE
+*What can be replaced with something else?*
 
-## When to Use
+| Component | Substitute With | New Possibility |
+|-----------|-----------------|-----------------|
+| [element] | [replacement] | [what it enables] |
 
-- Brainstorming new products or features
-- Improving existing processes
-- Breaking creative blocks
-- Innovation workshops
-- Finding new angles on stale problems
+---
 
-## References
+## C: COMBINE
+*What can be merged, blended, or bundled together?*
 
-See `references/examples.md` for detailed SCAMPER sessions.
+| Combine This | With This | Result |
+|--------------|-----------|--------|
+| [element A] | [element B] | [new thing] |
+
+---
+
+## A: ADAPT
+*What can be copied, borrowed, or modified from elsewhere?*
+
+| Source | Idea to Adapt | How to Apply |
+|--------|---------------|--------------|
+| [where it's from] | [the concept] | [application here] |
+
+---
+
+## M: MODIFY / MAGNIFY / MINIMIZE
+*What can be changed, enlarged, or reduced?*
+
+| Element | Change | Effect |
+|---------|--------|--------|
+| [element] | [modification] | [result] |
+
+---
+
+## P: PUT TO OTHER USES
+*What else could this be used for?*
+
+| Current Use | New Use | New Market/Context |
+|-------------|---------|-------------------|
+| [how it's used now] | [different use] | [who would want it] |
+
+---
+
+## E: ELIMINATE
+*What can be removed, omitted, or simplified?*
+
+| Element to Remove | Why We Think We Need It | What If Gone? |
+|-------------------|------------------------|---------------|
+| [element] | [assumed reason] | [possibility] |
+
+---
+
+## R: REVERSE / REARRANGE
+*What can be flipped, reordered, or turned inside out?*
+
+| Current State | Reversed/Rearranged | Possibility |
+|---------------|---------------------|-------------|
+| [how it is now] | [flipped version] | [what opens up] |
+
+---
+
+## Idea Harvest
+
+**Top Ideas Generated**
+
+| Idea | From (S/C/A/M/P/E/R) | Feasibility | Impact |
+|------|---------------------|-------------|--------|
+| [best idea] | [letter] | High/Med/Low | High/Med/Low |
+
+**Wild Card**
+The craziest idea that might actually work:
+> [Idea]
+
+## Guidelines
+
+- Quantity over quality during generation
+- No idea is too wild—judge later
+- Each prompt can generate multiple ideas
+- Combining ideas from different letters often yields best results
+
+$ARGUMENTS

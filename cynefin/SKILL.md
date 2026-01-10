@@ -1,76 +1,104 @@
 ---
 name: cynefin
-description: Sense-making framework that categorizes problems by their nature (Simple, Complicated, Complex, Chaotic, Confused) to select the right approach. Different problems require fundamentally different responses.
+description: Cynefin sense-making framework categorizing problems as Simple, Complicated, Complex, Chaotic, or Confused to select the right approach. Use when unsure how to tackle a problem.
 user-invocable: true
 ---
 
-# Cynefin Framework
+# Cynefin Analysis
 
-A sense-making framework developed by Dave Snowden that helps leaders recognize what kind of problem they're facing and respond appropriately.
+Analyze a situation through the Cynefin framework to understand what type of problem it is and choose the appropriate response.
 
-The key insight: Different types of problems require fundamentally different approaches. What works in one domain can be counterproductive in another.
+## Instructions
 
-## Available Commands
+Determine which Cynefin domain the problem belongs to, then apply the appropriate response approach. Be willing to recognize that parts of a problem may span multiple domains.
 
-| Command | Purpose |
-|---------|---------|
-| `/cynefin` | Analyze a situation through the Cynefin lens |
-| `/categorize` | Determine which domain a problem belongs to |
+### Output Format
 
-## Usage
+**Situation**: [What we're analyzing]
 
-```
-/cynefin Our new market expansion strategy
-/cynefin Why is team morale so low?
-/categorize The bug in our payment system
-```
+---
 
-## The Five Domains
+## Initial Assessment
 
-```
-                    ORDERED              UNORDERED
-              ┌─────────────────┬─────────────────┐
-              │   COMPLICATED   │    COMPLEX      │
-              │                 │                 │
-              │   Analyze →     │   Probe →       │
-              │   Sense →       │   Sense →       │
-              │   Respond       │   Respond       │
-              │                 │                 │
-              │   (Expert)      │   (Emergent)    │
-              ├─────────────────┼─────────────────┤
-              │   OBVIOUS/      │    CHAOTIC      │
-              │   SIMPLE        │                 │
-              │                 │                 │
-              │   Sense →       │   Act →         │
-              │   Categorize →  │   Sense →       │
-              │   Respond       │   Respond       │
-              │                 │                 │
-              │   (Best         │   (Novel)       │
-              │   Practice)     │                 │
-              └─────────────────┴─────────────────┘
-                            CONFUSED
-                      (Don't know which domain)
-```
+**Characteristics Check**
 
-## The Domains
+| Characteristic | Yes/No/Maybe | Evidence |
+|---------------|--------------|----------|
+| Cause and effect are clear and predictable | | |
+| Experts can analyze and determine the answer | | |
+| Outcomes can only be understood in hindsight | | |
+| The situation is unstable/in crisis | | |
+| We genuinely don't know what kind of problem this is | | |
 
-| Domain | Characteristic | Approach | Example |
-|--------|---------------|----------|---------|
-| **Simple/Obvious** | Clear cause→effect | Best practice | Following a recipe |
-| **Complicated** | Cause→effect with analysis | Expert analysis | Engineering a bridge |
-| **Complex** | Cause→effect only in hindsight | Safe-to-fail probes | Raising a child |
-| **Chaotic** | No perceivable cause→effect | Act first to stabilize | Crisis response |
-| **Confused** | Don't know which domain | Break down, categorize | Most initial states |
+---
 
-## When to Use
+## Domain Classification
 
-- Strategic planning and problem-solving
-- Organizational change initiatives
-- Project management approach selection
-- Crisis response calibration
-- Avoiding "best practice" when it doesn't apply
+**Primary Domain**: [Simple/Complicated/Complex/Chaotic/Confused]
 
-## References
+**Why this domain?**
+[Reasoning for the classification]
 
-See `references/domains.md` for detailed domain characteristics.
-See `references/examples.md` for categorized examples.
+---
+
+## Domain-Appropriate Response
+
+### If SIMPLE/OBVIOUS
+*Sense → Categorize → Respond*
+
+**Best Practice to Apply**: [The established approach]
+
+### If COMPLICATED
+*Sense → Analyze → Respond*
+
+**Experts Needed**: [Who has the expertise?]
+**Analysis Required**: [What to investigate?]
+
+### If COMPLEX
+*Probe → Sense → Respond*
+
+**Safe-to-Fail Experiments**:
+| Probe | What We'd Learn | Amplify if... | Dampen if... |
+|-------|-----------------|---------------|---------------|
+| [experiment] | [insight] | [success indicators] | [failure indicators] |
+
+**Key Mindset**: Don't try to predict. Try things, observe, adapt.
+
+### If CHAOTIC
+*Act → Sense → Respond*
+
+**Immediate Stabilization**: [What action do we take right now?]
+
+### If CONFUSED
+*Break down, then categorize*
+
+| Sub-problem | Likely Domain | Why |
+|-------------|---------------|-----|
+| [sub-problem] | [domain] | [reasoning] |
+
+---
+
+## Boundary Warnings
+
+| Transition | Warning Signs | What to Do |
+|------------|--------------|------------|
+| Simple → Chaotic | Complacency | Challenge assumptions |
+| Complicated → Complex | Analysis not converging | Try probes instead |
+| Complex → Chaotic | Loss of control | Stabilize fast |
+
+---
+
+## Recommended Approach
+
+**Given this is a [DOMAIN] problem, we should:**
+1. [Primary approach]
+2. [Supporting action]
+
+## Guidelines
+
+- Most people default to Complicated (analysis) when Complex (probes) is needed
+- "Best practice" is only valid in Simple domain
+- In Complex, you can't predict—you can only experiment and adapt
+- In Chaotic, act first, think later
+
+$ARGUMENTS

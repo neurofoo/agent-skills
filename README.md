@@ -1,71 +1,94 @@
 # Agent Skills
 
-A collection of thinking frameworks and decision-making tools as slash commands for AI coding assistants.
+A collection of thinking frameworks and decision-making tools as skills for AI coding assistants.
 
 ## Installation
 
 ### Claude Code
 
 ```bash
-# User-level (all projects)
+# Clone the repository
 git clone https://github.com/neurofoo/agent-skills.git
-cp -r agent-skills/*/ ~/.claude/commands/
+cd agent-skills
+
+# Install all skills (user-level, all projects)
+mkdir -p ~/.claude/skills
+cp -r */ ~/.claude/skills/
 
 # Or project-level (single project)
-cp -r agent-skills/*/ .claude/commands/
+mkdir -p .claude/skills
+cp -r */ .claude/skills/
 ```
+
+### Install Individual Skills
+
+To install only specific skills:
+
+```bash
+# User-level
+mkdir -p ~/.claude/skills
+cp -r ooda ~/.claude/skills/
+cp -r premortem ~/.claude/skills/
+
+# Or project-level
+mkdir -p .claude/skills
+cp -r ooda .claude/skills/
+cp -r premortem .claude/skills/
+```
+
+After installation, restart Claude Code. Skills appear in the `/skills` menu and can be invoked directly (e.g., `/ooda`, `/premortem`).
 
 ## Available Skills
 
 ### Decision & Analysis
 
-| Skill | Commands | Description |
-|-------|----------|-------------|
-| **[OODA Loop](ooda-loop/)** | `/ooda`, `/observe`, `/orient`, `/decide`, `/execute` | Military-origin decision loop: Observe → Orient → Decide → Execute |
-| **[Pre-Mortem](pre-mortem/)** | `/premortem` | Imagine failure, work backward to prevent it |
-| **[WRAP](wrap/)** | `/wrap`, `/widen`, `/reality-test`, `/attain-distance`, `/prepare` | Counter decision biases: Widen options, Reality-test, Attain distance, Prepare to be wrong |
-| **[Cynefin](cynefin/)** | `/cynefin`, `/categorize` | Categorize problems as Simple/Complicated/Complex/Chaotic |
-| **[Red Team](red-team/)** | `/redteam`, `/advocate` | Adversarial analysis and devil's advocate |
-| **[SWOT](swot/)** | `/swot` | Strengths, Weaknesses, Opportunities, Threats analysis |
+| Skill | Invoke | Description |
+|-------|--------|-------------|
+| **OODA Loop** | `/ooda` | Military-origin decision loop: Observe, Orient, Decide, Act |
+| **Pre-Mortem** | `/premortem` | Imagine failure, work backward to prevent it |
+| **WRAP** | `/wrap` | Counter decision biases: Widen options, Reality-test, Attain distance, Prepare |
+| **Cynefin** | `/cynefin` | Categorize problems as Simple/Complicated/Complex/Chaotic |
+| **Red Team** | `/redteam` | Adversarial analysis to find weaknesses and vulnerabilities |
+| **SWOT** | `/swot` | Strengths, Weaknesses, Opportunities, Threats analysis |
 
 ### Creative & Ideation
 
-| Skill | Commands | Description |
-|-------|----------|-------------|
-| **[SCAMPER](scamper/)** | `/scamper`, `/substitute`, `/combine`, `/adapt`, `/modify`, `/purpose`, `/eliminate`, `/reverse` | 7 creative prompts for innovation |
-| **[Six Thinking Hats](six-hats/)** | `/sixhats`, `/white`, `/red`, `/black`, `/yellow`, `/green`, `/blue` | Parallel thinking from 6 perspectives |
-| **[Design Thinking](design-thinking/)** | `/design`, `/empathize`, `/define`, `/ideate`, `/prototype`, `/test` | Human-centered design process |
+| Skill | Invoke | Description |
+|-------|--------|-------------|
+| **SCAMPER** | `/scamper` | 7 creative prompts: Substitute, Combine, Adapt, Modify, Put to other uses, Eliminate, Reverse |
+| **Six Thinking Hats** | `/sixhats` | Parallel thinking from 6 perspectives (facts, feelings, caution, benefits, creativity, process) |
+| **Design Thinking** | `/design` | Human-centered design: Empathize, Define, Ideate, Prototype, Test |
 
 ### Learning & Understanding
 
-| Skill | Commands | Description |
-|-------|----------|-------------|
-| **[Feynman Technique](feynman/)** | `/feynman`, `/explain`, `/simplify` | Explain simply, find gaps, refine |
-| **[Socratic Method](socratic/)** | `/socratic`, `/question` | Deep questioning to expose assumptions |
-| **[Five Whys](five-whys/)** | `/5whys` | Iterative root cause analysis |
+| Skill | Invoke | Description |
+|-------|--------|-------------|
+| **Feynman Technique** | `/feynman` | Explain simply to find knowledge gaps, then refine |
+| **Socratic Method** | `/socratic` | Deep questioning to expose assumptions and reach understanding |
+| **Five Whys** | `/5whys` | Iterative root cause analysis |
 
 ### Prioritization
 
-| Skill | Commands | Description |
-|-------|----------|-------------|
-| **[Eisenhower Matrix](eisenhower/)** | `/eisenhower`, `/prioritize` | Urgent/Important 4-quadrant prioritization |
-| **[RICE Scoring](rice-scoring/)** | `/rice`, `/score` | Quantitative prioritization: Reach × Impact × Confidence / Effort |
-| **[MoSCoW](moscow/)** | `/moscow` | Must have, Should have, Could have, Won't have |
+| Skill | Invoke | Description |
+|-------|--------|-------------|
+| **Eisenhower Matrix** | `/eisenhower` | Urgent/Important 4-quadrant prioritization |
+| **RICE Scoring** | `/rice` | Quantitative prioritization: Reach x Impact x Confidence / Effort |
+| **MoSCoW** | `/moscow` | Must have, Should have, Could have, Won't have |
 
 ### Retrospectives & Learning
 
-| Skill | Commands | Description |
-|-------|----------|-------------|
-| **[After-Action Review](aar/)** | `/aar`, `/review` | What was expected? What happened? Why? What next? |
-| **[Post-Mortem](post-mortem/)** | `/postmortem`, `/incident` | Blameless incident analysis |
-| **[Start-Stop-Continue](start-stop-continue/)** | `/retro`, `/ssc` | Simple 3-column retrospective |
+| Skill | Invoke | Description |
+|-------|--------|-------------|
+| **After-Action Review** | `/aar` | What was expected? What happened? Why? What next? |
+| **Post-Mortem** | `/postmortem` | Blameless incident analysis |
+| **Start-Stop-Continue** | `/retro` | Simple 3-column retrospective |
 
 ### Strategic
 
-| Skill | Commands | Description |
-|-------|----------|-------------|
-| **[Wardley Mapping](wardley-mapping/)** | `/wardley`, `/map` | Value chain + evolution strategic mapping |
-| **[Jobs to Be Done](jtbd/)** | `/jtbd`, `/jobs` | Understand what job customers hire products for |
+| Skill | Invoke | Description |
+|-------|--------|-------------|
+| **Wardley Mapping** | `/wardley` | Value chain + evolution strategic mapping |
+| **Jobs to Be Done** | `/jtbd` | Understand what job customers hire products for |
 
 ## Quick Reference
 
@@ -73,28 +96,39 @@ cp -r agent-skills/*/ .claude/commands/
 |---------------------|-----|
 | Make a complex decision | `/ooda`, `/wrap` |
 | Find root cause | `/5whys`, `/socratic` |
-| Brainstorm ideas | `/scamper`, `/sixhats`, `/ideate` |
-| Evaluate risks | `/premortem`, `/redteam`, `/black` |
+| Brainstorm ideas | `/scamper`, `/sixhats`, `/design` |
+| Evaluate risks | `/premortem`, `/redteam` |
 | Prioritize work | `/eisenhower`, `/rice`, `/moscow` |
 | Learn from failure | `/aar`, `/postmortem` |
-| Understand users | `/jtbd`, `/empathize` |
+| Understand users | `/jtbd`, `/design` |
 | Plan strategy | `/wardley`, `/swot`, `/cynefin` |
-| Simplify explanation | `/feynman`, `/explain` |
-| Challenge assumptions | `/advocate`, `/socratic` |
-| Team retrospective | `/retro`, `/ssc` |
+| Simplify explanation | `/feynman` |
+| Challenge assumptions | `/redteam`, `/socratic` |
+| Team retrospective | `/retro` |
 
 ## Structure
 
-Each skill follows this structure:
+Each skill is a directory with a single SKILL.md file:
 
 ```
 [skill-name]/
-  SKILL.md              # Metadata and overview
-  commands/
-    [command].md        # Slash command instructions
-  references/
-    examples.md         # Domain examples
-    [other].md          # Additional reference material
+  SKILL.md    # Frontmatter + instructions + examples
+```
+
+SKILL.md format:
+
+```yaml
+---
+name: skillname
+description: What this skill does and when to use it.
+user-invocable: true
+---
+
+# Skill Title
+
+[Instructions for running the analysis]
+
+$ARGUMENTS
 ```
 
 ## Usage Examples
@@ -108,13 +142,6 @@ Each skill follows this structure:
 /feynman Kubernetes
 /swot Our competitive position
 ```
-
-## Contributing
-
-Skills follow the established pattern. See any existing skill as a template:
-- `SKILL.md` has YAML frontmatter with `name` and `description`
-- Command files end with `$ARGUMENTS` placeholder
-- Examples show real-world application across domains
 
 ## License
 

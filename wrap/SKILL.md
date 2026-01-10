@@ -1,58 +1,122 @@
 ---
 name: wrap
-description: Decision-making framework from the book "Decisive" by Chip and Dan Heath. Counters the four villains of decision-making through Widening options, Reality-testing, Attaining distance, and Preparing to be wrong.
+description: WRAP decision framework countering the four villains—narrow framing, confirmation bias, short-term emotion, and overconfidence. Use for major decisions or when stuck between options.
 user-invocable: true
 ---
 
-# WRAP Framework
+# WRAP Decision Framework
 
-A decision-making framework from "Decisive" by Chip and Dan Heath. It addresses the four villains that undermine good decisions:
+Apply the complete WRAP framework to make a better decision by countering the four villains of decision-making.
 
-| Villain | WRAP Counter |
-|---------|--------------|
-| Narrow framing | **W**iden your options |
-| Confirmation bias | **R**eality-test your assumptions |
-| Short-term emotion | **A**ttain distance before deciding |
-| Overconfidence | **P**repare to be wrong |
+## Instructions
 
-## Available Commands
+Work through all four phases sequentially. Each phase targets a specific cognitive bias that undermines good decisions.
 
-| Command | Purpose |
-|---------|---------|
-| `/wrap` | Run full WRAP framework on a decision |
-| `/widen` | Generate more options (counter narrow framing) |
-| `/reality-test` | Test assumptions with evidence (counter confirmation bias) |
-| `/attain-distance` | Get emotional distance (counter short-term emotion) |
-| `/prepare` | Plan for being wrong (counter overconfidence) |
+### Output Format
 
-## Usage
+**Decision**: [What are we deciding?]
+**Context**: [Key constraints and stakes]
 
-```
-/wrap Should I take this job offer?
-/widen How to increase our revenue
-/reality-test We think customers want feature X
-/attain-distance I'm furious about this project decision
-/prepare Our launch plan
-```
+---
 
-## The Process
+## W: WIDEN Your Options
 
-```
-W → R → A → P
-│   │   │   │
-│   │   │   └── What will we do if we're wrong?
-│   │   └────── How will we feel about this in 10/10/10?
-│   └────────── How do we test this before committing?
-└────────────── What options haven't we considered?
-```
+*Counter: Narrow Framing ("Should I do X?" → "What are all my options?")*
 
-## When to Use
+**Current Framing**
+How is the decision currently framed? (Often as "whether or not")
 
-- Major life or career decisions
-- Strategic business choices
-- High-stakes decisions with limited information
-- Any time you feel "stuck" between two options
+**Expanded Options**
+| # | Option | Why It's Worth Considering |
+|---|--------|---------------------------|
+| 1 | [option] | [rationale] |
+| 2 | [option] | [rationale] |
+| 3 | [option] | [rationale] |
+| 4 | [option] | [rationale] |
 
-## References
+**Option-Finding Techniques**
+- Vanishing options test: "If you couldn't do X, what would you do?"
+- Opportunity cost: "What else could you do with this time/money?"
+- Find someone who solved it: "Who's had this problem?"
 
-See `references/examples.md` for detailed walkthroughs.
+---
+
+## R: REALITY-TEST Your Assumptions
+
+*Counter: Confirmation Bias (seeking evidence that confirms what we want)*
+
+**Key Assumptions**
+| Assumption | How Would We Know If Wrong? |
+|------------|----------------------------|
+| [assumption 1] | [test] |
+| [assumption 2] | [test] |
+
+**Consider the Opposite**
+For each option, what would it take to be convinced it's wrong?
+
+**Ooch**
+Is there a small experiment we can run to test this before fully committing?
+
+| Option | Small Test | What We'd Learn |
+|--------|-----------|-----------------|
+| [option] | [test] | [insight] |
+
+---
+
+## A: ATTAIN Distance Before Deciding
+
+*Counter: Short-term Emotion (deciding when angry, excited, or desperate)*
+
+**10/10/10**
+| Time Horizon | How will you feel about this decision? |
+|--------------|----------------------------------------|
+| 10 minutes | [how you feel now] |
+| 10 months | [how you'll likely feel] |
+| 10 years | [long-term perspective] |
+
+**What Would I Tell My Best Friend?**
+If someone you loved faced this decision, what would you tell them?
+
+---
+
+## P: PREPARE to Be Wrong
+
+*Counter: Overconfidence ("I'm sure this will work")*
+
+**Premortem**
+Imagine this decision failed completely. What went wrong?
+
+| Failure Mode | How to Prevent/Detect |
+|--------------|----------------------|
+| [what could fail] | [safeguard] |
+
+**Tripwires**
+Set a future point to reconsider:
+
+| Tripwire | Action If Triggered |
+|----------|-------------------|
+| [date or condition] | [what we'll do] |
+
+---
+
+## Decision
+
+**Recommendation**
+Based on the WRAP analysis:
+> [Your decision and reasoning]
+
+**Key Safeguards**
+- [Safeguard 1]
+- [Safeguard 2]
+
+**Review Date**: [When to reassess]
+
+## Guidelines
+
+- Don't skip phases—each counters a different bias
+- "Should I?" is almost always narrow framing
+- Look for the third option beyond the obvious two
+- Ooch when you can—small tests beat big analysis
+- Set tripwires before you need them
+
+$ARGUMENTS

@@ -1,50 +1,74 @@
 ---
 name: moscow
-description: Prioritization technique categorizing requirements as Must have, Should have, Could have, or Won't have. Clarifies scope and forces trade-off conversations.
+description: MoSCoW prioritization categorizing items as Must have, Should have, Could have, or Won't have. Use for scope definition, feature prioritization, or when everything feels equally important.
 user-invocable: true
 ---
 
 # MoSCoW Prioritization
 
-A prioritization framework that forces clarity about what's truly essential versus nice-to-have. The name comes from the categories: **M**ust, **S**hould, **C**ould, **W**on't.
+Categorize items into Must have, Should have, Could have, and Won't have for clear scope and priorities.
 
-## Available Commands
+## Instructions
 
-| Command | Purpose |
-|---------|---------|
-| `/moscow` | Categorize items into Must/Should/Could/Won't |
+Take the list of items provided and sort them into MoSCoW categories. Be rigorous about what's truly a "Must"—if the project/goal can still succeed without it, it's not a Must.
 
-## Usage
+### Output Format
 
-```
-/moscow [list of features for our MVP]
-/moscow My weekend tasks: clean garage, fix bike, meal prep, call mom, organize photos
-/moscow Requirements for the new hire
-```
+**Context**
+What are we prioritizing for? What are the constraints (time, budget, capacity)?
 
-## The Categories
+**Prioritized List**
 
-| Category | Meaning | If Missing... |
-|----------|---------|---------------|
-| **Must** | Non-negotiable; project fails without it | Failure; don't ship |
-| **Should** | Important but not critical; workarounds exist | Degraded but viable |
-| **Could** | Desirable if time/resources permit | No significant impact |
-| **Won't** | Explicitly out of scope for this iteration | Not expected |
+### Must Have (Critical)
+*Without these, the project fails or is pointless*
 
-## Key Principle
+- [ ] [Item] — [Why it's a must]
+- [ ] [Item] — [Why it's a must]
 
-**Must ≤ 60% of total effort**
+### Should Have (Important)
+*Significantly adds value; painful to omit but project survives*
 
-If everything is a "Must," nothing is. The power of MoSCoW is forcing the "Won't" conversation—explicitly agreeing what you're NOT doing.
+- [ ] [Item] — [Value it adds]
+- [ ] [Item] — [Value it adds]
 
-## When to Use
+### Could Have (Nice to Have)
+*Desirable if time permits; low impact if cut*
 
-- Defining MVP scope
-- Sprint or release planning
-- Project scoping with stakeholders
-- Personal to-do prioritization
-- Any situation where everything feels "important"
+- [ ] [Item] — [Why it's optional]
+- [ ] [Item] — [Why it's optional]
 
-## References
+### Won't Have (Not This Time)
+*Explicitly out of scope; may revisit later*
 
-See `references/examples.md` for detailed walkthroughs.
+- [ ] [Item] — [Why it's deferred]
+- [ ] [Item] — [Why it's deferred]
+
+**Effort Distribution**
+
+| Category | Items | Est. Effort % |
+|----------|-------|---------------|
+| Must | X | ≤60% |
+| Should | X | ~20% |
+| Could | X | ~10% |
+| Won't | X | 0% (deferred) |
+
+**Red Flags**
+- If Must > 60% of effort: scope may be too large
+- If no Won'ts: probably not being honest about constraints
+- If everything is Must: priorities haven't been set
+
+**Rationale**
+Explain the key trade-offs made and the reasoning behind contentious categorizations.
+
+**Next Step**
+What's the first Must item to tackle?
+
+## Guidelines
+
+- Ask "If we shipped without this, would we fail?" for each Must
+- Challenge "Musts" that are really "someone really wants this"
+- Make Won'ts explicit—avoids scope creep later
+- Consider dependencies (a Must might require a "hidden" Must)
+- Stakeholder alignment is essential—this isn't just your opinion
+
+$ARGUMENTS

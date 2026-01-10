@@ -1,58 +1,121 @@
 ---
 name: jtbd
-description: Jobs to Be Done framework for understanding what customers really want. People don't buy products—they hire them to do a job. Focus on the job, not the product.
+description: Jobs to Be Done analysis to understand what customers really want. Use for product discovery, competitive analysis, or understanding why customers hire/fire solutions.
 user-invocable: true
 ---
 
-# Jobs to Be Done (JTBD)
+# Jobs to Be Done Analysis
 
-A framework for understanding customer motivation developed by Clayton Christensen and others. The core insight:
+Analyze a product, feature, or situation through the Jobs to Be Done framework to understand what customers really want.
 
-**People don't buy products. They hire products to do a job.**
+## Instructions
 
-A "job" is the progress someone is trying to make in a particular circumstance.
+Identify the underlying jobs customers are trying to accomplish, including functional, emotional, and social dimensions. Consider the full context of when and why they "hire" solutions.
 
-## Available Commands
+### Output Format
 
-| Command | Purpose |
-|---------|---------|
-| `/jtbd` | Analyze a product/feature through the Jobs to Be Done lens |
-| `/jobs` | Alias for /jtbd |
+**Subject**: [Product/feature/situation being analyzed]
 
-## Usage
+---
 
-```
-/jtbd Why do people use our budgeting app?
-/jobs What job does Uber do better than taxis?
-/jtbd Help me understand our customer segments
-```
+## The Context
 
-## The Framework
+**When does the job arise?**
+[Describe the triggering situation or circumstance]
 
-**Job Statement Format**:
+**Who has this job?**
+[Customer segments or personas]
+
+**How are they currently solving it?**
+[Existing solutions, competitors, or workarounds]
+
+---
+
+## Job Statement
+
+**Core Job**
 > When [situation], I want to [motivation], so I can [expected outcome].
 
-**Example**:
-> When I'm commuting on the subway, I want to feel productive, so I can feel like I'm not wasting my time.
+---
 
-## Key Concepts
+## Job Dimensions
 
-| Concept | Description |
-|---------|-------------|
-| **Functional Job** | Practical task to complete |
-| **Emotional Job** | How they want to feel |
-| **Social Job** | How they want to be perceived |
-| **Hiring/Firing** | Choosing to use (or stop using) a product |
-| **Compensating Behaviors** | Workarounds before a solution exists |
+### Functional Job
+*The practical task they're trying to complete*
 
-## When to Use
+| Job | Importance | Current Solution |
+|-----|------------|-----------------|
+| [functional job 1] | High/Med/Low | [how they do it now] |
 
-- Product discovery and design
-- Understanding competitive alternatives
-- Identifying unmet needs
-- Positioning and messaging
-- Feature prioritization
+### Emotional Job
+*How they want to feel*
 
-## References
+| Feeling They Want | Feeling They Want to Avoid |
+|------------------|---------------------------|
+| [positive emotion] | [negative emotion] |
 
-See `references/examples.md` for detailed JTBD analyses.
+### Social Job
+*How they want to be perceived*
+
+| How They Want to Be Seen | By Whom |
+|-------------------------|---------|
+| [perception] | [audience] |
+
+---
+
+## Forces Analysis
+
+**Forces pushing toward change**
+| Force | Strength |
+|-------|----------|
+| Push: Frustration with current solution | [description] |
+| Pull: Attraction of new solution | [description] |
+
+**Forces resisting change**
+| Force | Strength |
+|-------|----------|
+| Anxiety: Fear about new solution | [description] |
+| Inertia: Comfort with current way | [description] |
+
+---
+
+## Compensating Behaviors
+
+*What workarounds do people use when no good solution exists?*
+
+| Workaround | Why They Do It | What It Reveals |
+|------------|---------------|-----------------|
+| [behavior] | [reason] | [insight] |
+
+---
+
+## Competitive Alternatives
+
+*Competition is anything that could be hired for this job*
+
+| Alternative | When It Gets Hired | Strengths | Weaknesses |
+|-------------|-------------------|-----------|------------|
+| [competitor] | [situation] | [pros] | [cons] |
+| [do nothing] | [situation] | [pros] | [cons] |
+
+---
+
+## Insights
+
+**The real job is...**
+[What you've learned about what customers actually want]
+
+**Current solutions fail because...**
+[Gaps in existing solutions]
+
+**Opportunity areas...**
+[Where better solutions could win]
+
+## Guidelines
+
+- Jobs are stable; solutions change. Focus on the job, not the product.
+- "Do nothing" is always a competitor
+- Emotional and social jobs often matter more than functional ones
+- The circumstance matters as much as the job itself
+
+$ARGUMENTS
