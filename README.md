@@ -1,48 +1,6 @@
-# OODA Loop
+# Agent Skills
 
-A structured decision-making framework for AI coding assistants. Based on Boyd's OODA loop, adapted for any domain—business, creative, technical, personal, or research.
-
-```
-OBSERVE → ORIENT → DECIDE → EXECUTE
-   ↑                           │
-   └───────── feedback ────────┘
-```
-
-## The Framework
-
-| Phase | Question | Risk if Skipped |
-|-------|----------|-----------------|
-| **Observe** | What is actually happening? | Solving the wrong problem |
-| **Orient** | Why is it happening? | Treating symptoms, not causes |
-| **Decide** | What's the best approach? | Suboptimal or risky choice |
-| **Execute** | Did it work? | Unverified assumptions |
-
-## Commands
-
-| Command | Purpose |
-|---------|---------|
-| `/ooda` | Run full 4-phase analysis |
-| `/observe` | Gather facts and current state |
-| `/orient` | Analyze root causes and context |
-| `/decide` | Generate and evaluate options |
-| `/execute` | Plan implementation with verification |
-
-## Usage Examples
-
-```
-/ooda Should I accept this job offer?
-/ooda Why did our conversion rate drop 20%?
-/ooda How should I approach this refactor?
-```
-
-Or run phases individually:
-
-```
-/observe The deploy failed and users are reporting errors
-/orient [after gathering facts]
-/decide [after understanding root cause]
-/execute [after choosing approach]
-```
+A collection of thinking frameworks and decision-making tools as slash commands for AI coding assistants.
 
 ## Installation
 
@@ -50,56 +8,114 @@ Or run phases individually:
 
 ```bash
 # User-level (all projects)
-git clone https://github.com/neurofoo/ooda-loop.git
-cp -r ooda-loop/claude/ooda-loop ~/.claude/commands/
+git clone https://github.com/neurofoo/agent-skills.git
+cp -r agent-skills/claude/* ~/.claude/commands/
 
 # Or project-level (single project)
-cp -r ooda-loop/claude/ooda-loop .claude/commands/
+cp -r agent-skills/claude/* .claude/commands/
 ```
 
-<!--
-### OpenCode
+## Available Skills
 
-```bash
-# TBD
-```
+### Decision & Analysis
 
-### OpenAI
+| Skill | Commands | Description |
+|-------|----------|-------------|
+| **[OODA Loop](claude/ooda-loop/)** | `/ooda`, `/observe`, `/orient`, `/decide`, `/execute` | Military-origin decision loop: Observe → Orient → Decide → Execute |
+| **[Pre-Mortem](claude/pre-mortem/)** | `/premortem` | Imagine failure, work backward to prevent it |
+| **[WRAP](claude/wrap/)** | `/wrap`, `/widen`, `/reality-test`, `/attain-distance`, `/prepare` | Counter decision biases: Widen options, Reality-test, Attain distance, Prepare to be wrong |
+| **[Cynefin](claude/cynefin/)** | `/cynefin`, `/categorize` | Categorize problems as Simple/Complicated/Complex/Chaotic |
+| **[Red Team](claude/red-team/)** | `/redteam`, `/advocate` | Adversarial analysis and devil's advocate |
+| **[SWOT](claude/swot/)** | `/swot` | Strengths, Weaknesses, Opportunities, Threats analysis |
 
-```bash
-# TBD
-```
--->
+### Creative & Ideation
+
+| Skill | Commands | Description |
+|-------|----------|-------------|
+| **[SCAMPER](claude/scamper/)** | `/scamper`, `/substitute`, `/combine`, `/adapt`, `/modify`, `/purpose`, `/eliminate`, `/reverse` | 7 creative prompts for innovation |
+| **[Six Thinking Hats](claude/six-hats/)** | `/sixhats`, `/white`, `/red`, `/black`, `/yellow`, `/green`, `/blue` | Parallel thinking from 6 perspectives |
+| **[Design Thinking](claude/design-thinking/)** | `/design`, `/empathize`, `/define`, `/ideate`, `/prototype`, `/test` | Human-centered design process |
+
+### Learning & Understanding
+
+| Skill | Commands | Description |
+|-------|----------|-------------|
+| **[Feynman Technique](claude/feynman/)** | `/feynman`, `/explain`, `/simplify` | Explain simply, find gaps, refine |
+| **[Socratic Method](claude/socratic/)** | `/socratic`, `/question` | Deep questioning to expose assumptions |
+| **[Five Whys](claude/five-whys/)** | `/5whys` | Iterative root cause analysis |
+
+### Prioritization
+
+| Skill | Commands | Description |
+|-------|----------|-------------|
+| **[Eisenhower Matrix](claude/eisenhower/)** | `/eisenhower`, `/prioritize` | Urgent/Important 4-quadrant prioritization |
+| **[RICE Scoring](claude/rice-scoring/)** | `/rice`, `/score` | Quantitative prioritization: Reach × Impact × Confidence / Effort |
+| **[MoSCoW](claude/moscow/)** | `/moscow` | Must have, Should have, Could have, Won't have |
+
+### Retrospectives & Learning
+
+| Skill | Commands | Description |
+|-------|----------|-------------|
+| **[After-Action Review](claude/aar/)** | `/aar`, `/review` | What was expected? What happened? Why? What next? |
+| **[Post-Mortem](claude/post-mortem/)** | `/postmortem`, `/incident` | Blameless incident analysis |
+| **[Start-Stop-Continue](claude/start-stop-continue/)** | `/retro`, `/ssc` | Simple 3-column retrospective |
+
+### Strategic
+
+| Skill | Commands | Description |
+|-------|----------|-------------|
+| **[Wardley Mapping](claude/wardley-mapping/)** | `/wardley`, `/map` | Value chain + evolution strategic mapping |
+| **[Jobs to Be Done](claude/jtbd/)** | `/jtbd`, `/jobs` | Understand what job customers hire products for |
+
+## Quick Reference
+
+| When You Need To... | Use |
+|---------------------|-----|
+| Make a complex decision | `/ooda`, `/wrap` |
+| Find root cause | `/5whys`, `/socratic` |
+| Brainstorm ideas | `/scamper`, `/sixhats`, `/ideate` |
+| Evaluate risks | `/premortem`, `/redteam`, `/black` |
+| Prioritize work | `/eisenhower`, `/rice`, `/moscow` |
+| Learn from failure | `/aar`, `/postmortem` |
+| Understand users | `/jtbd`, `/empathize` |
+| Plan strategy | `/wardley`, `/swot`, `/cynefin` |
+| Simplify explanation | `/feynman`, `/explain` |
+| Challenge assumptions | `/advocate`, `/socratic` |
+| Team retrospective | `/retro`, `/ssc` |
 
 ## Structure
 
+Each skill follows this structure:
+
 ```
 claude/
-  ooda-loop/
-    SKILL.md              # Skill metadata and overview
+  [skill-name]/
+    SKILL.md              # Metadata and overview
     commands/
-      ooda.md             # Full loop analysis
-      observe.md          # Gather facts
-      orient.md           # Analyze causes
-      decide.md           # Evaluate options
-      execute.md          # Plan action
+      [command].md        # Slash command instructions
     references/
-      mental-models.md    # Frameworks for analysis
       examples.md         # Domain examples
+      [other].md          # Additional reference material
 ```
 
-## When to Use
+## Usage Examples
 
-**Full loop** (`/ooda`):
-- High-stakes decisions
-- Unfamiliar situations
-- Multiple stakeholders
-- Irreversible actions
+```
+/ooda Should I accept this job offer?
+/premortem We're launching the new product next week
+/5whys The deployment failed
+/rice Feature A vs Feature B vs Feature C
+/scamper How to improve our checkout flow
+/feynman Kubernetes
+/swot Our competitive position
+```
 
-**Individual phases**:
-- When you're already mid-process
-- To go deeper on a specific phase
-- Quick lightweight analysis
+## Contributing
+
+Skills follow the established pattern. See any existing skill as a template:
+- `SKILL.md` has YAML frontmatter with `name` and `description`
+- Command files end with `$ARGUMENTS` placeholder
+- Examples show real-world application across domains
 
 ## License
 

@@ -1,9 +1,10 @@
 ---
 name: ooda-loop
-description: Universal decision-making framework using the OODE loop (Observe, Orient, Decide, Execute). Provides slash commands for structured problem-solving across any domain—business, creative, research, technical, or personal decisions.
+description: Universal decision-making framework using the OODA loop (Observe, Orient, Decide, Act). Provides slash commands for structured problem-solving across any domain—business, creative, research, technical, or personal decisions.
+user-invocable: true
 ---
 
-# OODE Loop Framework
+# OODA Loop Framework
 
 Slash commands for systematic decision-making based on Boyd's OODA loop.
 
