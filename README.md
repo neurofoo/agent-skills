@@ -4,7 +4,26 @@ A collection of thinking frameworks and decision-making tools as skills for AI c
 
 ## Installation
 
-### Claude Code
+### Marketplace (Recommended)
+
+Install directly in Claude Code:
+
+```
+/plugin marketplace add neurofoo/agent-skills
+```
+
+Or install specific plugin categories:
+
+```
+/plugin marketplace add neurofoo/agent-skills/thinking-frameworks
+/plugin marketplace add neurofoo/agent-skills/prioritization-skills
+/plugin marketplace add neurofoo/agent-skills/creative-skills
+/plugin marketplace add neurofoo/agent-skills/learning-skills
+/plugin marketplace add neurofoo/agent-skills/retrospective-skills
+/plugin marketplace add neurofoo/agent-skills/writing-skills
+```
+
+### Manual Installation
 
 ```bash
 # Clone the repository
@@ -90,6 +109,14 @@ After installation, restart Claude Code. Skills appear in the `/skills` menu and
 | **Wardley Mapping** | `/wardley` | Value chain + evolution strategic mapping |
 | **Jobs to Be Done** | `/jtbd` | Understand what job customers hire products for |
 
+### Writing
+
+| Skill | Invoke | Description |
+|-------|--------|-------------|
+| **Elements of Style** | `/eos-style` | Style guidance based on Strunk & White |
+| **Composition** | `/eos-composition` | Principles of composition and structure |
+| **Usage** | `/eos-usage` | Words and expressions commonly misused |
+
 ## Quick Reference
 
 | When You Need To... | Use |
@@ -105,14 +132,17 @@ After installation, restart Claude Code. Skills appear in the `/skills` menu and
 | Simplify explanation | `/feynman` |
 | Challenge assumptions | `/redteam`, `/socratic` |
 | Team retrospective | `/retro` |
+| Improve writing | `/eos-style`, `/eos-composition`, `/eos-usage` |
 
 ## Structure
 
-Each skill is a directory with a single SKILL.md file:
-
 ```
-[skill-name]/
-  SKILL.md    # Frontmatter + instructions + examples
+agent-skills/
+├── .claude-plugin/
+│   └── marketplace.json    # Marketplace manifest
+├── [skill-name]/
+│   └── SKILL.md            # Frontmatter + instructions + examples
+└── ...
 ```
 
 SKILL.md format:
@@ -141,6 +171,7 @@ $ARGUMENTS
 /scamper How to improve our checkout flow
 /feynman Kubernetes
 /swot Our competitive position
+/eos-style Review my blog post draft
 ```
 
 ## License

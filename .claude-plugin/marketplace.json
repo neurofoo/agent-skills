@@ -1,0 +1,84 @@
+{
+  "name": "neurofoo-agent-skills",
+  "owner": {
+    "name": "Neurofoo",
+    "email": "noone@neurofoo.com"
+  },
+  "metadata": {
+    "description": "Thinking frameworks and decision-making skills for Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "thinking-frameworks",
+      "description": "Decision and analysis frameworks including OODA, SWOT, Cynefin, Red Team, Pre-mortem, WRAP, 5 Whys, and Post-mortem",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./ooda",
+        "./swot",
+        "./cynefin",
+        "./redteam",
+        "./premortem",
+        "./wrap",
+        "./5whys",
+        "./postmortem"
+      ]
+    },
+    {
+      "name": "prioritization-skills",
+      "description": "Prioritization frameworks including Eisenhower Matrix, RICE Scoring, and MoSCoW",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./eisenhower",
+        "./rice",
+        "./moscow"
+      ]
+    },
+    {
+      "name": "creative-skills",
+      "description": "Creative and ideation frameworks including SCAMPER, Six Thinking Hats, and Design Thinking",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./scamper",
+        "./sixhats",
+        "./design"
+      ]
+    },
+    {
+      "name": "learning-skills",
+      "description": "Learning and understanding frameworks including Feynman Technique, Socratic Method, and Jobs to Be Done",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./feynman",
+        "./socratic",
+        "./jtbd"
+      ]
+    },
+    {
+      "name": "retrospective-skills",
+      "description": "Review and retrospective frameworks including After-Action Review, Start-Stop-Continue, and Wardley Mapping",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./aar",
+        "./retro",
+        "./wardley"
+      ]
+    },
+    {
+      "name": "writing-skills",
+      "description": "Writing skills based on Elements of Style covering style, composition, and usage",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./eos-style",
+        "./eos-composition",
+        "./eos-usage"
+      ]
+    }
+  ]
+}
